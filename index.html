@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mausam · Weather &amp; air quality</title>
+<meta name="description" content="Live weather, 24-hour and 7-day forecast, and air quality for any city. Pakistan cities one tap away.">
+<meta property="og:title" content="Mausam · Weather & air quality">
+<meta property="og:description" content="Live weather, forecast and air quality for any city.">
+<meta property="og:image" content="https://saheriqbaldev-prog.github.io/mausam-weather/screenshot.png">
+<meta name="theme-color" content="#3d7bd9">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@600&text=%D9%85%D9%88%D8%B3%D9%85&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="sky-clear-day">
+<div class="app">
+  <header class="top">
+    <a class="brand" href="./" aria-label="Mausam home">
+      <span class="logo" aria-hidden="true"></span>
+      <span class="brand-txt"><b>Mausam</b><span class="urdu" lang="ur">موسم</span></span>
+    </a>
+    <div class="search" role="search">
+      <label for="q" class="sr">Search a city</label>
+      <input id="q" type="search" placeholder="Search a city…" autocomplete="off" spellcheck="false"
+             role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list">
+      <ul id="results" class="results" role="listbox" hidden></ul>
+    </div>
+    <div class="top-actions">
+      <button class="pill" id="locate" type="button" title="Use my location">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="2.2" fill="currentColor"/></svg>
+        <span>My location</span>
+      </button>
+      <div class="unit" role="group" aria-label="Temperature unit">
+        <button type="button" data-unit="C" aria-pressed="true">°C</button>
+        <button type="button" data-unit="F" aria-pressed="false">°F</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="chips" aria-label="Pakistan cities" id="chips"></nav>
+
+  <main id="main" aria-live="polite" aria-busy="true">
+    <div class="loading" id="loading"><span class="spinner" aria-hidden="true"></span>Loading weather…</div>
+  </main>
+
+  <footer class="foot">
+    Weather and air quality data by <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a> (CC BY 4.0)
+    · Built by <a href="https://saheriqbaldev-prog.github.io/">Saher Iqbal</a>
+    · <a href="https://github.com/saheriqbaldev-prog/mausam-weather">Source</a>
+  </footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
